@@ -1,16 +1,28 @@
-## Hi there 👋
+# 👋 Hi, I'm Yasin Vismeh
 
-<!--
-**YVismeh/YVismeh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> **Software Engineer | Computer Instructor | Backend Specialist**
 
-Here are some ideas to get you started:
+I'm a passionate developer and instructor with deep expertise in building scalable systems, REST APIs, and teaching others how to code. I believe in practical, project-based learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 Core Skills
+
+**Languages**  
+`Python` `Java` `C#`
+
+**Backend & APIs**  
+`Django (Expert)` `REST API` `REST Framework`
+
+**Frontend & Design**  
+`HTML` `CSS` `Figma`
+
+**Systems & Networking**  
+`Linux` `Bash` `CMD` `IT` `Networking` `Cybersecurity (Intermediate)`
+
+## 🎓 Teaching
+
+I'm a **computer instructor** – I teach most of the above skills to students and professionals. My goal is to make complex topics simple and practical.
+
+## 📫 Connect with me
+
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?logo=linkedin&logoColor=white)](your-link)
+[![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/YasinVismeh)
