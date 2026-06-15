@@ -1,28 +1,32 @@
-# 👋 Hi, I'm Yasin Vismeh
+# 🧑‍🏫 Yasin Vismeh
 
-> **Software Engineer | Computer Instructor | Backend Specialist**
+**Computer Instructor | Backend Developer | Tech Generalist**
 
-I'm a passionate developer and instructor with deep expertise in building scalable systems, REST APIs, and teaching others how to code. I believe in practical, project-based learning.
+I don't just write code – I teach it.
 
-## 🧠 Core Skills
+## 💻 Technical Stack
 
-**Languages**  
-`Python` `Java` `C#`
+| Category | Technologies |
+|----------|--------------|
+| Languages | Python, Java, C# |
+| Backend | Django (full/expert), REST API, DRF |
+| Frontend & UI | HTML, CSS, Figma |
+| Systems | Linux, Bash, CMD, IT, Networking |
+| Security | Cybersecurity fundamentals (intermediate) |
 
-**Backend & APIs**  
-`Django (Expert)` `REST API` `REST Framework`
+## 🎯 What I do
 
-**Frontend & Design**  
-`HTML` `CSS` `Figma`
+- Build robust backend systems and REST APIs
+- Teach programming, Linux, networking, and security concepts
+- Design simple, effective UI prototypes with Figma
 
-**Systems & Networking**  
-`Linux` `Bash` `CMD` `IT` `Networking` `Cybersecurity (Intermediate)`
+## 🗣️ Teaching Style
 
-## 🎓 Teaching
+> "I teach what I actually use in real projects – no theory overload."
 
-I'm a **computer instructor** – I teach most of the above skills to students and professionals. My goal is to make complex topics simple and practical.
+I'm an active **computer instructor**, covering most of my skills in structured courses.
 
-## 📫 Connect with me
+## 🌐 Find me
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?logo=linkedin&logoColor=white)](your-link)
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/YasinVismeh)
+- GitHub: [@YasinVismeh](https://github.com/YasinVismeh)
+- LinkedIn: (add your link)
